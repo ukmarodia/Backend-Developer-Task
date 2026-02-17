@@ -51,3 +51,5 @@ docker-compose up --build
 - `POST /api/v1/products/` - create product (admin only)
 - `PUT /api/v1/products/{id}` - update product (admin only)
 - `DELETE /api/v1/products/{id}` - delete product (admin only)
+
+Check [SCALABILITY.md](SCALABILITY.md) for how the project is structured to scale.
