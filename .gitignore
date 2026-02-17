@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+app.log
+node_modules/
+dist/
+.vscode/
+.idea/
